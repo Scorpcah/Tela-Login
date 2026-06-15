@@ -1,0 +1,108 @@
+:root {
+    --bg-color-fallback: #0a0a0a;
+    --container-bg: #141414;
+    --text-color: #c0c0c0;
+    --accent-color: #8b0000;
+    --border-color: #333333;
+}
+
+body {
+    background-image: url('./KgCW9IzS-fond-decran-LEtrange-Noel-de-monsieur-Jack-56.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+}
+
+.login-container {
+    z-index: 2; 
+    background-color: var(--container-bg);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--accent-color);
+    width: 320px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9);
+}
+
+.gothic-header h2 {
+    color: var(--accent-color);
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #888;
+    letter-spacing: 1px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    background-color: #000;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+.login-button {
+    background-color: transparent;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    padding: 12px;
+    font-size: 16px;
+    font-family: inherit;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: var(--accent-color);
+    color: #fff;
+}
+
+.message-container {
+    min-height: 20px;
+    margin-top: 20px;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.message-container.error {
+    color: #ff4c4c;
+}
+
+.message-container.success {
+    color: #a0a0a0;
+}
